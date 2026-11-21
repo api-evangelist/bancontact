@@ -53,6 +53,9 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -71,7 +74,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -140,6 +143,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/bancontact-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -185,6 +191,15 @@ artifacts:
   openapi/bancontact-refunds-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/bancontact-callback-to-merchants-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-merchant-acknowledge-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-merchant-endpoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/bancontact-merchant-reconciliation-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -194,6 +209,21 @@ artifacts:
   overlays/bancontact-payment-v3-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/bancontact-payments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-payoutlist-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-payoutpayments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-payoutrefunds-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bancontact-refunds-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/bancontact-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -228,9 +258,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/bancontact-verify-callback.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/bancontact-sla.yml:
     method: generated
     evidence: declared in the artifact
   vocabulary/bancontact-vocabulary.yaml:
